@@ -1,0 +1,127 @@
+/* Basic CSS Boilerplate */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+  width: 100%;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  background: black;
+  padding: 10px;
+}
+
+.todo-app {
+  width: 100%;
+    max-width: 540px;
+    background:linear-gradient(135deg,#484747,#526968);
+    margin:100px auto 20px;
+    padding:40px 30px 70px;
+    border-radius: 10px;
+}
+
+.todo-app h2{
+    color: rgb(235, 233, 233);
+    display: flex;
+     align-items: center;
+     margin-bottom: 20px;
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+.todo-app h2 img{
+    width: 40px;
+    margin-left: 5px;  
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #edeef0;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.row input{
+    flex: 1;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 200;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.row button{
+    border: none;
+    outline: none;
+    padding: 16px 40px;
+    background: #f37a09;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+
+#list-container{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li{
+  list-style: none;
+  font-size: 16px;
+  padding: 12px 8px 12px 50px;
+  user-select: none;
+  cursor: pointer;
+  position: relative;
+  color: rgb(223, 221, 221);
+}
+
+ul li::before{
+  content: '';
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url("./assets/unchecked-41-removebg-preview.png");
+  background-size: cover;
+  background-position: center;
+  top: 8px;
+  left: 8px;
+}
+
+ul li.checked{
+  color: #dad9d9;
+  text-decoration: line-through;
+}
+
+ul li.checked::before{
+  background-image: url("./assets/check-mark-computer-icons-clip-art-png-favpng-vE1Lc9vYBVMdrVbTEzv3hea5V-removebg-preview.png");
+}
+
+ul li span{
+  position: absolute;
+  right: 0;
+  top: 5px;
+  width: 40px;
+  height: 40px;
+  font-size: 22px;
+  color: rgb(241, 239, 239);
+  line-height: 40px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+ul li span:hover{
+  background: #79797a;
+}
